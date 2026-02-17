@@ -1,0 +1,1537 @@
+{
+  "anatomy_physiology": [
+    {
+      "title": "Electrical Conduction System",
+      "content": "The heart's electrical system controls the timing of your heartbeat. It initiates the impulse and sends it through the heart muscle.",
+      "image": "/images/anatomy/fixedconjunction.png",
+      "steps": [
+        { "step": "1. SA Node", "detail": "Sinoatrial Node (60-100 bpm). The natural pacemaker. Located in the Right Atrium." },
+        { "step": "2. AV Node", "detail": "Atrioventricular Node (40-60 bpm). Located at the junction of atria and ventricles. Delays the impulse to allow ventricles to fill." },
+        { "step": "3. Bundle of His", "detail": "Transmits impulses from the AV node to the ventricles." },
+        { "step": "4. Bundle Branches", "detail": "Right and Left bundle branches carry the impulse down the septum." },
+        { "step": "5. Purkinje Fibers", "detail": "20-40 bpm. Distribute the impulse through the ventricular muscle, causing contraction." }
+      ]
+    },
+    {
+      "title": "Blood Flow Pathway",
+      "content": "The path blood takes through the heart, lungs, and body.",
+      "image": "/images/anatomy/blood pathway.png",
+      "steps": [
+        { "step": "1. Inflow", "detail": "Deoxygenated blood enters Right Atrium via Superior & Inferior Vena Cava." },
+        { "step": "2. Tricuspid Valve", "detail": "Blood flows through the Tricuspid Valve into the Right Ventricle." },
+        { "step": "3. Pulmonary Valve", "detail": "Right Ventricle pumps blood through Pulmonary Valve to Pulmonary Artery -> Lungs (for Oxygen)." },
+        { "step": "4. Return", "detail": "Oxygenated blood returns via Pulmonary Veins into the Left Atrium." },
+        { "step": "5. Mitral Valve", "detail": "Blood flows through Mitral (Bicuspid) Valve into the Left Ventricle." },
+        { "step": "6. Outflow", "detail": "Left Ventricle (Powerhouse) pumps blood through Aortic Valve -> Aorta -> Body." }
+      ]
+    }
+  ],
+  "ecg_basics": [
+    {
+      "component": "P Wave",
+      "represents": "Atrial Depolarization (Contraction).",
+      "normal_characteristics": "Small, rounded, upright in Lead II. Every P wave should be followed by a QRS complex.",
+      "duration_details": "0.06 – 0.12 seconds (1.5-3 small boxes).",
+      "clinical_relevance": "Indicates electrical activity originating in the SA node or atria. Consistent morphology implies a single atrial pacemaker.",
+      "abnormal_findings": [
+        "Absent: Atrial Fibrillation, Junctional Rhythm.",
+        "Irregular/Multiple shapes: Wandering Atrial Pacemaker, Multifocal Atrial Tachycardia.",
+        "Tall/Peaked: Atrial enlargement (e.g., Right Atrial Hypertrophy).",
+        "Inverted: Retrograde conduction from AV junction or low atrial ectopic focus."
+      ]
+    },
+    {
+      "component": "PR Interval",
+      "represents": "Time from onset of atrial depolarization to onset of ventricular depolarization. Represents conduction time from SA node through atria, AV node, Bundle of His, and Purkinje fibers.",
+      "normal_characteristics": "Isoelectric line from beginning of P wave to beginning of QRS complex.",
+      "duration_details": "0.12 – 0.20 seconds (3-5 small boxes).",
+      "clinical_relevance": "Indicates the health of the AV node's conduction. A delay at this point ensures proper ventricular filling before contraction.",
+      "abnormal_findings": [
+        "Prolonged (>0.20s): First Degree AV Block, AV nodal disease, Beta-blockers, Calcium Channel Blockers, Digoxin toxicity.",
+        "Short (<0.12s): Pre-excitation syndromes (e.g., Wolff-Parkinson-White), Junctional Rhythm."
+      ]
+    },
+    {
+      "component": "QRS Complex",
+      "represents": "Ventricular Depolarization (Contraction). Atrial repolarization occurs simultaneously but is hidden.",
+      "normal_characteristics": "Sharp, narrow deflection after the PR interval. May consist of Q, R, and S waves.",
+      "duration_details": "0.06 – 0.12 seconds (1.5-3 small boxes).",
+      "clinical_relevance": "Represents the spread of electrical impulse through the ventricles. Its duration reflects ventricular conduction system integrity.",
+      "abnormal_findings": [
+        "Wide (>0.12s): Bundle Branch Block, Ventricular Tachycardia, PVCs, electrolyte imbalances (e.g., hyperkalemia).",
+        "Absent: Ventricular Fibrillation, Asystole, complete AV block with ventricular escape failure.",
+        "Bizarre/Abnormal morphology: PVCs, Ventricular Tachycardia."
+      ]
+    },
+    {
+      "component": "ST Segment",
+      "represents": "Period of early ventricular repolarization (between ventricular depolarization and full repolarization).",
+      "normal_characteristics": "Usually isoelectric (flat) – aligns with the PR segment.",
+      "duration_details": "Variable (begins at J point, ends at T wave onset).",
+      "clinical_relevance": "Crucial indicator of myocardial ischemia or injury.",
+      "abnormal_findings": [
+        "Elevation (>1mm above baseline in limb leads, >2mm in precordial leads): Acute Myocardial Infarction (STEMI), Pericarditis.",
+        "Depression (>0.5mm below baseline): Myocardial Ischemia, Digoxin effect, subendocardial infarction."
+      ]
+    },
+    {
+      "component": "T Wave",
+      "represents": "Ventricular Repolarization (Resting/Recovery phase of the ventricles).",
+      "normal_characteristics": "Rounded, generally asymmetrical, upright in Lead II (opposite to QRS direction).",
+      "duration_details": "Variable (approx. 0.16 seconds).",
+      "clinical_relevance": "Reflects ventricular recovery. Highly sensitive to electrolyte disturbances and ischemia.",
+      "abnormal_findings": [
+        "Tall/Peaked: Hyperkalemia, early MI.",
+        "Inverted: Myocardial Ischemia, Bundle Branch Block, Ventricular Hypertrophy.",
+        "Flattened: Hypokalemia, ischemia."
+      ]
+    },
+    {
+      "component": "QT Interval",
+      "represents": "Total time for ventricular depolarization and repolarization (from start of QRS to end of T wave).",
+      "normal_characteristics": "Duration varies with heart rate.",
+      "duration_details": "Typically 0.36 – 0.44 seconds (adjust for rate, e.g., QTc <0.44s).",
+      "clinical_relevance": "Indicates the total electrical systole duration. A critical value for medication safety.",
+      "abnormal_findings": [
+        "Prolonged (>0.44s or corrected QTc): Risk of Torsades de Pointes (a life-threatening polymorphic VT), electrolyte imbalances (hypokalemia, hypomagnesemia), certain medications (e.g., antiarrhythmics, antipsychotics).",
+        "Short (<0.36s): Hypercalcemia, Digoxin effect."
+      ]
+    }
+  ],
+  "rhythm_interpretation_steps": [
+    {
+      "step": "1. Determine the Heart Rate",
+      "description": "Count the number of QRS complexes in a 6-second strip and multiply by 10. This method is best for both regular and irregular rhythms.",
+      "key_focus": "Speed of electrical activity. Essential for classifying bradycardias and tachycardias.",
+      "methods": [
+        "6-second method: Count QRS complexes in 6 seconds (30 large squares) and multiply by 10. This method is best for both regular and irregular rhythms."
+      ],
+      "visual_cues": "Closeness of R waves (closer = faster, further apart = slower).",
+      "example_image": "/images/ecg_steps/step1_rate.png",
+      "implications": "Too fast: reduced filling time, decreased cardiac output. Too slow: inadequate perfusion, decreased cardiac output."
+    },
+    {
+      "step": "2. Determine the Heart Rhythm",
+      "description": "Is the rhythm regular or irregular? Compare the R-R intervals (distance between consecutive R waves) or P-P intervals (distance between consecutive P waves). Consistently equal intervals indicate a regular rhythm; varying intervals indicate irregularity.",
+      "key_focus": "Pattern of heartbeats.",
+      "methods": [
+        "Counting method: Observe if R waves appear at consistent intervals visually. Compare P-P intervals similarly for atrial regularity."
+      ],
+      "visual_cues": "Evenly spaced R waves and P waves.",
+      "example_image": "/images/ecg_steps/step2_rhythm.png",
+      "implications": "Irregular rhythms (e.g., Atrial Fibrillation) can indicate loss of consistent pacemaker control or conduction blocks. Irregularity can impact cardiac output and stroke risk."
+    },
+    {
+      "step": "3. Evaluate P Waves",
+      "description": "Are P waves present? Do they occur regularly? Is there one P wave for every QRS complex? Are they upright and uniform? Abnormal or absent P waves can indicate atrial dysfunction (e.g., Atrial Fibrillation, Atrial Flutter).",
+      "key_focus": "Atrial activity and origin of impulse.",
+      "methods": [
+        "Inspect each beat for P waves. Note their shape, direction, and consistency.",
+        "Determine relationship to QRS: Is every P followed by a QRS? Is every QRS preceded by a P?"
+      ],
+      "visual_cues": "Small, rounded, upright deflection before QRS (Normal Sinus). Sawtooth waves (Atrial Flutter). Chaotic fibrillatory waves (Atrial Fibrillation).",
+      "example_image": "/images/ecg_steps/step3_pwave.png",
+      "implications": "Absent P waves usually mean the impulse isn't starting in the SA node. Abnormal P waves can indicate atrial enlargement or ectopic beats."
+    },
+    {
+      "step": "4. Measure the PR Interval",
+      "description": "Measure from the beginning of the P wave to the beginning of the QRS complex. A normal PR interval is typically 0.12 to 0.20 seconds (3-5 small boxes). A prolonged PR interval indicates a delay in AV conduction, such as a First Degree AV Block.",
+      "key_focus": "Time for impulse to travel from atria to ventricles. Normal duration: 0.12 to 0.20 seconds.",
+      "methods": [
+        "Count the small squares from the beginning of the P wave to the beginning of the QRS complex and multiply by 0.04 seconds per small square. A normal PR interval is 0.12 to 0.20 seconds."
+      ],
+      "visual_cues": "The flat segment between the P wave and the QRS complex.",
+      "example_image": "/images/ecg_steps/step4_printerval.png",
+      "implications": "Prolonged PR: First-degree AV block. Can be due to AV nodal dysfunction, certain medications (e.g., beta-blockers, digoxin). Short PR: Pre-excitation syndromes (e.g., Wolff-Parkinson-White), Junctional Rhythm."
+    },
+    {
+      "step": "5. Measure the QRS Duration",
+      "description": "Measure from the beginning to the end of the QRS complex. A normal QRS duration is typically 0.06 to 0.12 seconds (1.5-3 small boxes). A wide QRS complex (>0.12s) suggests a delay in ventricular depolarization or a ventricular origin of the impulse (e.g., Bundle Branch Block, PVCs, Ventricular Tachycardia).",
+      "key_focus": "Ventricular depolarization time. Normal duration: 0.06 to 0.12 seconds.",
+      "methods": [
+        "Count the small squares from the beginning to the end of the QRS complex and multiply by 0.04 seconds per small square. A normal QRS duration is 0.06 to 0.12 seconds."
+      ],
+      "visual_cues": "The sharp, pointed deflection representing ventricular contraction.",
+      "example_image": "/images/ecg_steps/step5_qrsduration.png",
+      "implications": "Narrow QRS: Supraventricular origin. Wide QRS: Ventricular origin (PVC, V-Tach) or conduction delay within the ventricles (Bundle Branch Block). Wide QRS rhythms are generally more concerning."
+    },
+    {
+      "step": "6. Assess the QT Interval",
+      "description": "Assess the QT interval using the 'Half-RR Rule'. Normal duration varies with heart rate (typically 0.36-0.44 seconds). A prolonged QT interval can indicate a risk for dangerous ventricular arrhythmias like Torsades de Pointes.",
+      "key_focus": "Total time for ventricular electrical activity (depolarization and repolarization). Normal duration: typically 0.36-0.44 seconds. Rule for quick assessment: Half-RR Rule.",
+      "methods": [
+        "The 'Half-RR Rule': Find the R wave. Measure the distance to the next R wave (RR interval). Visually compare the QT interval to half of that distance."
+      ],
+      "visual_cues": "From the start of the QRS to the end of the T wave. Interpretation: QT < ½ RR: Normal. QT ≈ ½ RR: Borderline. QT > ½ RR: Prolonged → dangerous.",
+      "example_image": "/images/ecg_steps/step6_qtinterval.png",
+      "implications": "Prolonged QT: Increased risk of life-threatening ventricular arrhythmias, especially Torsades de Pointes. Can be caused by electrolyte imbalances (hypokalemia, hypomagnesemia) or certain medications (e.g., antiarrhythmics, antipsychotics)."
+    }
+  ],
+  "rhythms": [
+    {
+      "id": "nsr",
+      "name": "Normal Sinus Rhythm",
+      "image": "/images/rhythms/nsr.png",
+      "category": "Sinus",
+      "ecg_features": {
+        "rate": "60 – 100 bpm",
+        "rhythm": "Regular",
+        "p_wave": "Normal, upright, 1:1 with QRS",
+        "pr_interval": "0.12 – 0.20 sec",
+        "qrs_complex": "< 0.12 sec"
+      },
+      "clinical_info": {
+        "pathophysiology": "The impulse originates in the SA node and travels through the normal conduction pathways (AV node -> Bundle of His -> Purkinje fibers) without delay or block.",
+        "causes": ["Normal physiologic state."],
+        "symptoms": ["None (Asymptomatic)."],
+        "complications": ["None."]
+      },
+      "management": {
+        "actions": ["Continue to monitor."],
+        "medications": ["None required."],
+        "nursing_priorities": ["Verify patient is asymptomatic.", "Document rhythm."]
+      }
+    },
+    {
+      "id": "sb",
+      "name": "Sinus Bradycardia",
+      "image": "/images/rhythms/sinus bradycardia.png",
+      "category": "Sinus",
+      "ecg_features": {
+        "rate": "< 60 bpm",
+        "rhythm": "Regular",
+        "p_wave": "Normal, upright, 1:1 with QRS",
+        "pr_interval": "Normal (0.12-0.20s)",
+        "qrs_complex": "Normal (< 0.12s)"
+      },
+      "clinical_info": {
+        "pathophysiology": "SA node fires at a rate slower than normal. Can be normal in athletes due to high vagal tone, or pathological due to SA node dysfunction.",
+        "causes": ["Athletes (high vagal tone)", "Beta-blockers", "Calcium Channel Blockers", "Digoxin", "Hypothyroidism", "Hypothermia", "Inferior Wall MI", "Increased ICP"],
+        "symptoms": ["Often asymptomatic", "Dizziness", "Syncope", "Hypotension", "Fatigue", "Confusion", "Chest pain"],
+        "complications": ["Reduced Cardiac Output", "Syncope/Falls", "Heart Failure"]
+      },
+      "management": {
+        "actions": ["Assess patient FIRST (Is this their baseline?)", "Obtain 12-lead ECG", "Apply oxygen if hypoxic"],
+        "medications": ["Atropine 0.5mg IV (if symptomatic)", "Dopamine infusion (if Atropine fails)", "Epinephrine infusion"],
+        "nursing_priorities": ["Differentiate between stable vs. unstable bradycardia.", "Prepare for Transcutaneous Pacing if unstable.", "Hold rate-slowing meds (Beta blockers)."]
+      }
+    },
+    {
+      "id": "st",
+      "name": "Sinus Tachycardia",
+      "image": "/images/rhythms/sinustachycardia.png",
+      "category": "Sinus",
+      "ecg_features": {
+        "rate": "> 100 bpm (usually 100-150)",
+        "rhythm": "Regular",
+        "p_wave": "Normal, upright, 1:1",
+        "pr_interval": "Normal",
+        "qrs_complex": "Normal"
+      },
+      "clinical_info": {
+        "pathophysiology": "SA node fires faster than normal due to increased sympathetic stimulation or decreased vagal tone. It is almost always a compensatory mechanism.",
+        "causes": ["Fever", "Pain", "Anxiety", "Hypovolemia (Dehydration/Hemorrhage)", "Hypotension", "Hypoxia", "Heart Failure", "Stimulants (Caffeine, Nicotine, Cocaine)"],
+        "symptoms": ["Palpitations", "Shortness of breath", "Anxiety", "Dizziness"],
+        "complications": ["Increased myocardial oxygen demand (risk of ischemia/MI)", "Decreased diastolic filling time"]
+      },
+      "management": {
+        "actions": ["Treat the UNDERLYING CAUSE (this is key)", "Give fluids for hypovolemia", "Administer antipyretics for fever", "Treat pain", "Calm patient"],
+        "medications": ["Beta-blockers (only if cause is cardiac/thyroid storm, NOT for compensation)"],
+        "nursing_priorities": ["Do NOT simply treat the rate; find out WHY the heart is racing.", "Check for signs of bleeding or infection/sepsis."]
+      }
+    },
+    {
+      "id": "aflutter",
+      "name": "Atrial Flutter",
+      "image": "/images/rhythms/atrial flutter.png",
+      "category": "Atrial",
+      "ecg_features": {
+        "rate": "Atrial 250-350 bpm. Ventricular varies (often 150, 100, or 75 due to block).",
+        "rhythm": "Atrial Regular (Sawtooth). Ventricular can be regular or irregular.",
+      "p_wave": "Sawtooth 'F' waves. No true P waves.",
+        "pr_interval": "Not measurable",
+        "qrs_complex": "Normal (narrow)"
+      },
+      "clinical_info": {
+        "pathophysiology": "A single re-entry circuit within the right atrium causes rapid, regular atrial depolarization (sawtooth pattern). The AV node blocks some impulses to protect the ventricles (e.g., 2:1 or 3:1 block).",
+        "causes": ["COPD", "Pulmonary Hypertension", "Valve Disease (Mitral)", "Thyrotoxicosis", "Post-cardiac surgery"],
+        "symptoms": ["Palpitations", "Shortness of breath", "Fatigue", "Anxiety"],
+        "complications": ["Thrombus formation (Stroke risk)", "Decreased Cardiac Output"]
+      },
+      "management": {
+        "actions": ["Cardioversion (if unstable)", "Catheter Ablation (curative)"],
+        "medications": ["Calcium Channel Blockers (Diltiazem)", "Beta-blockers", "Anticoagulants (Warfarin/Eliquis/Xarelto)"],
+        "nursing_priorities": ["Control ventricular rate.", "Ensure anticoagulation before cardioversion if >48h duration.", "Monitor for signs of stroke."]
+      }
+    },
+    {
+      "id": "afib",
+      "name": "Atrial Fibrillation",
+      "image": "/images/rhythms/atrial fibrillation.png",
+      "category": "Atrial",
+      "ecg_features": {
+        "rate": "Atrial > 350 (chaotic/unmeasurable). Ventricular varies.",
+        "rhythm": "Irregularly Irregular (Hallmark)",
+        "p_wave": "Absent. Replaced by chaotic fibrillatory 'f' waves.",
+        "pr_interval": "None",
+        "qrs_complex": "Normal (narrow)"
+      },
+      "clinical_info": {
+        "pathophysiology": "Multiple ectopic foci in the atria fire chaotic impulses. The atria 'quiver' instead of contracting effectively, leading to loss of 'atrial kick' (20-30% of CO).",
+        "causes": ["Advanced Age", "Hypertension", "Coronary Artery Disease", "Heart Failure", "Obesity/Sleep Apnea", "Alcohol ('Holiday Heart')"],
+        "symptoms": ["Palpitations", "Fatigue", "Weakness", "Shortness of breath", "Dizziness"],
+        "complications": ["Stroke (blood pools in left atrial appendage -> clots)", "Heart Failure (tachycardia-induced cardiomyopathy)"]
+      },
+      "management": {
+        "actions": ["Rate Control", "Rhythm Control", "Stroke Prevention"],
+        "medications": ["Diltiazem/Metoprolol (Rate)", "Amiodarone (Rhythm)", "Heparin/Warfarin/DOACs (Anticoagulation)"],
+        "nursing_priorities": ["Assess for Rapid Ventricular Response (RVR).", "Monitor neuro status (Stroke risk).", "Educate on bleeding precautions if anticoagulated."]
+      }
+    },
+    {
+      "id": "svt",
+      "name": "Supraventricular Tachycardia (SVT)",
+      "image": "/images/rhythms/supraventricular tachycardia.png",
+      "category": "Atrial",
+      "ecg_features": {
+        "rate": "150 – 250 bpm",
+        "rhythm": "Regular",
+        "p_wave": "Buried in T wave or QRS (not visible)",
+        "pr_interval": "Not measurable",
+        "qrs_complex": "Normal (narrow)"
+      },
+      "clinical_info": {
+        "pathophysiology": "Rapid rhythm originating above the ventricles, often due to a re-entry loop in the AV node (AVNRT). The heart beats so fast that diastolic filling time is severely reduced.",
+        "causes": ["Stress", "Caffeine/Stimulants", "Electrolyte Imbalance", "Rheumatic Heart Disease", "Digoxin Toxicity"],
+        "symptoms": ["Palpitations ('racing heart')", "Dizziness/Lightheadedness", "Chest pain", "Dyspnea", "Anxiety"],
+      "complications": ["Hemodynamic instability", "Angina", "Heart Failure"]
+      },
+      "management": {
+        "actions": ["Vagal Maneuvers (Bear down, Ice to face, Carotid massage by MD)", "Synchronized Cardioversion (if unstable)"],
+        "medications": ["Adenosine 6mg IV Push (Fast! + 20ml Flush) -> 12mg if needed", "Beta-blockers", "Calcium Channel Blockers"],
+        "nursing_priorities": ["Have crash cart ready when giving Adenosine (causes brief asystole).", "Educate patient on Valsalva maneuver.", "Monitor BP continuously."]
+      }
+    },
+    {
+      "id": "pvc",
+      "name": "Premature Ventricular Contractions (PVCs)",
+      "image": "/images/rhythms/premature ventricular contractions.png",
+      "category": "Ventricular",
+      "ecg_features": {
+        "rate": "Depends on underlying rhythm",
+        "rhythm": "Irregular due to early beats",
+      "p_wave": "None associated with the PVC",
+        "pr_interval": "None for the PVC",
+        "qrs_complex": "Wide and Bizarre (> 0.12s). T wave usually opposite to QRS."
+      },
+      "clinical_info": {
+        "pathophysiology": "An ectopic focus in the ventricle fires early, before the next sinus beat. The ventricle depolarizes abnormally (wide QRS) and less efficiently.",
+        "causes": ["Electrolyte Imbalance (Hypokalemia, Hypomagnesemia)", "Hypoxia", "Caffeine/Alcohol", "Myocardial Ischemia/MI", "Stress"],
+        "symptoms": ["'Skipped beat' sensation", "Palpitations", "'Thud' in chest"],
+        "complications": ["R-on-T Phenomenon (can trigger V-Fib)", "V-Tach (if >3 PVCs in a row)", "Reduced Cardiac Output (if frequent)"]
+      },
+      "management": {
+        "actions": ["Identify and treat cause (e.g., replace K+)", "Oxygen if hypoxic"],
+        "medications": ["Electrolytes (K+, Mg+)", "Amiodarone or Lidocaine (if frequent/symptomatic)"],
+        "nursing_priorities": ["Count frequency (>6/min is concerning).", "Check labs (K+, Mg+).", "Watch for patterns: Bigeminy, Trigeminy, or Multifocal PVCs."]
+      }
+    },
+    {
+      "id": "vtach",
+      "name": "Ventricular Tachycardia (V-Tach)",
+      "image": "/images/rhythms/ventricular tachycardia.png",
+      "category": "Ventricular",
+      "ecg_features": {
+        "rate": "100 – 250 bpm",
+        "rhythm": "Regular",
+        "p_wave": "Dissociated (if seen), usually absent",
+        "pr_interval": "None",
+      "qrs_complex": "Wide (> 0.12s). 'Tombstone' appearance."
+      },
+      "clinical_info": {
+        "pathophysiology": "A life-threatening dysrhythmia originating in the ventricles. Rapid firing prevents proper filling and output. Can be Monomorphic (steady shape) or Polymorphic (Torsades).",
+        "causes": ["Myocardial Infarction (scar tissue)", "CAD", "Severe Electrolyte Imbalance", "Drug Toxicity", "Prolonged QT"],
+        "symptoms": ["Palpitations", "Dyspnea", "Chest Pain", "Syncope", "Unconsciousness", "Cardiac Arrest"],
+        "complications": ["Deterioration into Ventricular Fibrillation", "Sudden Cardiac Death"]
+      },
+      "management": {
+        "actions": ["CHECK PULSE FIRST!", "Pulse Present (Stable): Amiodarone + Cardioversion prep", "Pulse Present (Unstable): Synchronized Cardioversion", "Pulseless: CPR + Defibrillation"],
+        "medications": ["Amiodarone 150mg IV (with pulse)", "Epinephrine / Amiodarone 300mg (pulseless)"],
+        "nursing_priorities": ["Assess Pulse immediately.", "Activate Code Blue if pulseless.", "Start CPR if pulseless.", "Defibrillate ASAP if pulseless."]
+      }
+    },
+    {
+      "id": "vfib",
+      "name": "Ventricular Fibrillation (V-Fib)",
+      "image": "/images/rhythms/ventricular fibrillation.png",
+      "category": "Ventricular",
+      "ecg_features": {
+        "rate": "None / Chaotic",
+        "rhythm": "Chaotic / Irregular / Wavy line",
+        "p_wave": "None",
+        "pr_interval": "None",
+      "qrs_complex": "None (no organized complexes)"
+      },
+      "clinical_info": {
+        "pathophysiology": "Ventricles are 'quivering' with no organized contraction. There is NO Cardiac Output. The patient is clinically dead.",
+        "causes": ["Acute MI", "Electrocution", "Prolonged QT", "R-on-T phenomenon", "Acidosis", "Severe Hypothermia"],
+        "symptoms": ["Pulseless", "Apneic", "Unresponsive"],
+        "complications": ["Death (within minutes if untreated)"]
+      },
+      "management": {
+        "actions": ["IMMEDIATE DEFIBRILLATION (Shock)", "High-quality CPR", "Airway management"],
+        "medications": ["Epinephrine 1mg IV q3-5min", "Amiodarone 300mg IV"],
+        "nursing_priorities": ["Early Defibrillation is the only cure.", "Minimize interruptions in chest compressions.", "Treat reversible causes (H's and T's)."]
+      }
+    },
+    {
+      "id": "asystole",
+      "name": "Asystole",
+      "image": "/images/rhythms/asystole.png",
+      "category": "Ventricular",
+      "ecg_features": {
+        "rate": "0",
+        "rhythm": "Flatline",
+        "p_wave": "None (or rare P waves without QRS)",
+        "pr_interval": "None",
+      "qrs_complex": "None"
+      },
+      "clinical_info": {
+        "pathophysiology": "Total absence of ventricular electrical activity. No contraction, no output.",
+        "causes": ["Hypoxia (most common)", "Hypovolemia", "Hydrogen Ion (Acidosis)", "Hyper/Hypokalemia", "Hypothermia", "Trauma"],
+        "symptoms": ["Pulseless", "Dead"],
+        "complications": ["Death"]
+      },
+      "management": {
+        "actions": ["CPR", "Airway/Oxygen", "Identify H's and T's"],
+        "medications": ["Epinephrine 1mg IV q3-5min"],
+        "nursing_priorities": ["DO NOT SHOCK (Asystole is not a shockable rhythm).", "Confirm in two leads to rule out fine V-Fib.", "Focus on high-quality CPR and Epinephrine."]
+      }
+    },
+    {
+      "id": "pea",
+      "name": "Pulseless Electrical Activity (PEA)",
+      "image": "/images/rhythms/pulseless electrical activity.png",
+      "category": "Ventricular",
+      "ecg_features": {
+        "rate": "Variable (often normal or slow)",
+        "rhythm": "Organized electrical activity, but no pulse",
+        "p_wave": "May or may not be present",
+        "pr_interval": "Variable",
+      "qrs_complex": "Normal or wide"
+      },
+      "clinical_info": {
+        "pathophysiology": "Organized electrical activity is present on the ECG monitor, but the heart muscle is not contracting effectively (or at all), resulting in no palpable pulse and no cardiac output. Often due to profound non-cardiac causes (H's and T's).",
+        "causes": [
+          "Hypovolemia", "Hypoxia", "Hydrogen ion (acidosis)", "Hypo-/Hyperkalemia", "Hypothermia",
+          "Toxins", "Tamponade (cardiac)", "Tension pneumothorax", "Thrombosis (coronary or pulmonary)"
+        ],
+      "symptoms": ["Pulseless", "Apneic", "Unresponsive (Clinical Death)"],
+      "complications": ["Death if underlying cause not identified and treated rapidly."]
+      },
+      "management": {
+        "actions": ["High-quality CPR", "Rapid identification and treatment of underlying H's and T's."],
+        "medications": ["Epinephrine 1mg IV q3-5min."],
+        "nursing_priorities": ["Immediate CPR.", "Assess for and treat reversible causes (H's and T's).", "DO NOT SHOCK (PEA is not a shockable rhythm)."]
+      }
+    },
+    {
+      "id": "avblock3",
+      "name": "3rd Degree AV Block (Complete Heart Block)",
+      "image": "/images/rhythms/avblock3.png",
+      "category": "AV Block",
+      "ecg_features": {
+        "rate": "Atrial 60-100. Ventricular 20-40 (slow).",
+        "rhythm": "Atria regular (P-P). Ventricles regular (R-R). DISSOCIATED.",
+        "p_wave": "Normal, but 'marching through' QRS complexes. No relationship.",
+        "pr_interval": "Variable / Random",
+      "qrs_complex": "Wide (if ventricular escape) or Narrow (if junctional escape)"
+      },
+      "clinical_info": {
+        "pathophysiology": "Complete block of conduction at the AV node. Atria and ventricles beat independently (AV Dissociation). Ventricles rely on a slow escape rhythm to survive.",
+        "causes": ["Severe Heart Disease", "Anterior MI", "Digoxin Toxicity", "Lyme Disease", "Aging conduction system"],
+        "symptoms": ["Severe Bradycardia", "Syncope (Stokes-Adams attacks)", "Confusion", "Heart Failure", "Hypotension"],
+        "complications": ["Asystole", "Cardiac Arrest"]
+      },
+      "management": {
+        "actions": ["Transcutaneous Pacing (TCP) immediately", "Permanent Pacemaker insertion"],
+        "medications": ["Atropine (often ineffective for wide QRS)", "Dopamine/Epi infusion as bridge to pacing"],
+        "nursing_priorities": ["Prepare for pacing immediately.", "Monitor for signs of poor perfusion.", "Do not rely on Atropine."]
+      }
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Acute Coronary Syndrome (ACS)",
+      "definition": "A sudden drop in coronary blood flow from plaque rupture and clot, spanning unstable angina to myocardial infarction."
+    },
+    {
+      "term": "Afterload",
+      "definition": "The resistance the ventricle must overcome to eject blood."
+    },
+    {
+      "term": "Cardiac Output",
+      "definition": "The volume of blood pumped per minute (stroke volume × heart rate). Normal is 4-8 L/min."
+    },
+    {
+      "term": "Preload",
+      "definition": "The volume of blood in the ventricles at the end of diastole (filling)."
+    },
+    {
+      "term": "Ejection Fraction",
+      "definition": "The percentage of blood leaving your heart each time it contracts. Normal is 55-70%."
+    },
+    {
+      "term": "Ischemia",
+      "definition": "Insufficient tissue oxygenation, usually due to restricted blood flow."
+    },
+    {
+      "term": "Myocardial Infarction (MI)",
+      "definition": "Death of heart muscle from lack of oxygenated blood flow."
+    },
+    {
+      "term": "R on T Phenomenon",
+      "definition": "When a PVC lands on the T wave of the previous beat, potentially triggering Ventricular Fibrillation."
+    }
+  ],
+  "application_questions": [
+    {
+      "id": "app_q1",
+      "questionType": "application",
+      "question_text": "A 68-year-old patient presents to the ER complaining of dizziness and fatigue. ECG shows a rhythm with a ventricular rate of 40 bpm, regular R-R intervals, normal P waves, but no consistent relationship between P waves and QRS complexes. Which rhythm is this, and what is the priority nursing intervention?",
+      "options": [
+        { "id": "a", "text": "Sinus Bradycardia; Administer Atropine 0.5mg IV." },
+        { "id": "b", "text": "3rd Degree AV Block; Prepare for transcutaneous pacing." },
+        { "id": "c", "text": "Ventricular Tachycardia; Prepare for synchronized cardioversion." },
+        { "id": "d", "text": "Atrial Fibrillation; Administer Diltiazem IV." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The ECG description (ventricular rate of 40 bpm, regular R-R, no consistent P-QRS relationship) is classic for a 3rd Degree AV Block. Due to severe bradycardia and symptoms (dizziness, fatigue), the patient is unstable. Transcutaneous pacing is the priority intervention for symptomatic 3rd Degree AV Block to increase the heart rate and improve cardiac output.",
+      "related_rhythm_id": "avblock3"
+    },
+    {
+      "id": "app_q2",
+      "questionType": "application",
+      "question_text": "A nurse is caring for a patient in Atrial Fibrillation with a rapid ventricular response (RVR). The patient suddenly becomes hypotensive and disoriented. What is the MOST appropriate initial nursing action?",
+      "options": [
+        { "id": "a", "text": "Administer ordered oral Metoprolol." },
+        { "id": "b", "text": "Prepare for synchronized cardioversion." },
+        { "id": "c", "text": "Administer a bolus of IV fluids." },
+        { "id": "d", "text": "Initiate CPR immediately." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "In Atrial Fibrillation with RVR, if the patient becomes hemodynamically unstable (hypotension, altered mental status), synchronized cardioversion is the priority intervention to restore sinus rhythm and improve cardiac output. Oral medications are too slow, IV fluids are not the definitive treatment for the arrhythmia, and CPR is only indicated if the patient is pulseless.",
+      "related_rhythm_id": "afib"
+    },
+    {
+      "id": "app_q3",
+      "questionType": "application",
+      "question_text": "Which ECG characteristic is MOST indicative of a Sinus Rhythm?",
+      "options": [
+        { "id": "a", "text": "Irregularly irregular R-R intervals." },
+        { "id": "b", "text": "P waves consistently followed by a QRS complex." },
+        { "id": "c", "text": "Wide and bizarre QRS complexes." },
+        { "id": "d", "text": "Sawtooth flutter waves." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "A defining characteristic of any Sinus Rhythm (Normal, Brady, Tachy) is that each atrial depolarization (P wave) is consistently followed by a ventricular depolarization (QRS complex), indicating the impulse originated in the SA node and conducted normally through the AV node. Irregularly irregular R-R is Afib. Wide QRS is ventricular. Sawtooth waves are Atrial Flutter.",
+      "related_rhythm_id": "nsr"
+    },
+    {
+      "id": "app_q4",
+      "questionType": "application",
+      "question_text": "A patient's ECG shows a narrow complex tachycardia at 180 bpm. P waves are not visible. The patient is alert but reports palpitations. What is the MOST likely rhythm and the appropriate initial intervention?",
+      "options": [
+        { "id": "a", "text": "Sinus Tachycardia; Treat the underlying cause." },
+        { "id": "b", "text": "Atrial Fibrillation; Administer Diltiazem." },
+        { "id": "c", "text": "Supraventricular Tachycardia (SVT); Attempt vagal maneuvers." },
+        { "id": "d", "text": "Ventricular Tachycardia; Prepare for synchronized cardioversion." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "A narrow complex tachycardia with P waves not visible is characteristic of SVT. Since the patient is alert (stable), initial management includes vagal maneuvers. If unsuccessful, Adenosine would be next. Cardioversion is for unstable patients.",
+      "related_rhythm_id": "svt"
+    },
+    {
+      "id": "app_q5",
+      "questionType": "application",
+      "question_text": "A patient is found unresponsive, pulseless, and apneic. The ECG monitor shows chaotic, disorganized electrical activity with no identifiable P waves or QRS complexes. What is the rhythm and the immediate priority intervention?",
+      "options": [
+        { "id": "a", "text": "Asystole; Initiate CPR and administer Epinephrine." },
+        { "id": "b", "text": "Pulseless Electrical Activity (PEA); Initiate CPR and administer Epinephrine." },
+        { "id": "c", "text": "Ventricular Fibrillation (V-Fib); Defibrillate immediately." },
+        { "id": "d", "text": "Ventricular Tachycardia; Administer Amiodarone IV." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Chaotic, disorganized electrical activity with no identifiable P waves or QRS complexes in an unresponsive, pulseless patient is V-Fib. This is a shockable rhythm, and immediate defibrillation is the priority intervention to restore an organized rhythm.",
+      "related_rhythm_id": "vfib"
+    },
+    {
+      "id": "app_q6",
+      "questionType": "application",
+      "question_text": "A patient in the cardiac unit has an ECG showing frequent Premature Ventricular Contractions (PVCs), sometimes with an R-on-T phenomenon. The nurse's primary concern should be:",
+      "options": [
+        { "id": "a", "text": "The patient is experiencing increased myocardial oxygen demand." },
+        { "id": "b", "text": "The PVCs are a normal variant and require no intervention." },
+        { "id": "c", "text": "The R-on-T phenomenon can trigger Ventricular Fibrillation." },
+        { "id": "d", "text": "The patient will likely develop Sinus Bradycardia." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "The R-on-T phenomenon, where a PVC falls on the vulnerable T wave of the preceding beat, can lead to the initiation of more lethal ventricular arrhythmias like Ventricular Fibrillation. This is a critical concern requiring immediate attention.",
+      "related_rhythm_id": "pvc"
+    },
+    {
+      "id": "app_q7",
+      "questionType": "application",
+      "question_text": "A patient with a history of heart failure is admitted with a regular heart rate of 35 bpm. ECG confirms a 3rd Degree AV Block. The patient is dizzy and hypotensive. What is the most appropriate initial nursing action?",
+      "options": [
+        { "id": "a", "text": "Sinus Bradycardia; Administer Atropine 0.5mg IV." },
+        { "id": "b", "text": "3rd Degree AV Block; Prepare for transcutaneous pacing." },
+        { "id": "c", "text": "Ventricular Tachycardia; Prepare for synchronized cardioversion." },
+        { "id": "d", "text": "Atrial Fibrillation; Administer Diltiazem IV." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The ECG description (ventricular rate of 40 bpm, regular R-R, no consistent P-QRS relationship) is classic for a 3rd Degree AV Block. Due to severe bradycardia and symptoms (dizziness, fatigue), the patient is unstable. Transcutaneous pacing is the priority intervention for symptomatic 3rd Degree AV Block to increase the heart rate and improve cardiac output.",
+      "related_rhythm_id": "avblock3"
+    },
+    {
+      "id": "app_q8",
+      "questionType": "application",
+      "question_text": "A nurse is reviewing an ECG and notes P waves marching through QRS complexes with no consistent PR interval, and a ventricular rate of 30 bpm. This pattern is characteristic of:",
+      "options": [
+        { "id": "a", "text": "First Degree AV Block." },
+        { "id": "b", "text": "Second Degree AV Block Type I (Wenckebach)." },
+        { "id": "c", "text": "3rd Degree AV Block." },
+        { "id": "d", "text": "Atrial Flutter." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "P waves marching through QRS complexes with no consistent PR interval and a slow ventricular rate indicates complete AV dissociation, which is the hallmark of 3rd Degree AV Block.",
+      "related_rhythm_id": "avblock3"
+    },
+    {
+      "id": "app_q9",
+      "questionType": "application",
+      "question_text": "What is the primary goal of anticoagulation therapy in patients with Atrial Fibrillation?",
+      "options": [
+        { "id": "a", "text": "To convert the rhythm back to normal sinus rhythm." },
+        { "id": "b", "text": "To control the ventricular heart rate." },
+        { "id": "c", "text": "To prevent the formation of blood clots and reduce stroke risk." },
+        { "id": "d", "text": "To reduce myocardial oxygen demand." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "In Atrial Fibrillation, the atria quiver chaotically, leading to blood stasis and an increased risk of thrombus formation, especially in the left atrial appendage. These clots can embolize and cause ischemic stroke. Anticoagulation is crucial for stroke prevention.",
+      "related_rhythm_id": "afib"
+    },
+    {
+      "id": "app_q10",
+      "questionType": "application",
+      "question_text": "A patient in the ICU suddenly becomes pulseless. The ECG monitor shows organized electrical activity, but a pulse cannot be palpated. What is the immediate priority intervention?",
+      "options": [
+        { "id": "a", "text": "Defibrillate immediately." },
+        { "id": "b", "text": "Administer 6mg Adenosine IV push." },
+        { "id": "c", "text": "Initiate high-quality CPR and administer Epinephrine." },
+        { "id": "d", "text": "Prepare for synchronized cardioversion." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "This scenario describes Pulseless Electrical Activity (PEA). For PEA, the treatment involves immediate high-quality CPR and administration of Epinephrine. Defibrillation is not indicated as there is organized electrical activity, just no mechanical contraction.",
+      "related_rhythm_id": "pea"
+    },
+    {
+      "id": "app_q11",
+      "questionType": "application",
+      "question_text": "Which of the following is a key distinguishing characteristic of Atrial Flutter compared to Atrial Fibrillation?",
+      "options": [
+        { "id": "a", "text": "Highly irregular R-R intervals." },
+        { "id": "b", "text": "Presence of sawtooth 'F' waves." },
+        { "id": "c", "text": "Absence of P waves." },
+        { "id": "d", "text": "Wide QRS complexes." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The presence of characteristic sawtooth 'F' waves (flutter waves) in the atrial rhythm is the hallmark of Atrial Flutter. Atrial Fibrillation has absent P waves and chaotic fibrillatory waves. Both typically have narrow QRS complexes (unless aberrancy).",
+      "related_rhythm_id": "aflutter"
+    },
+    {
+      "id": "app_q12",
+      "questionType": "application",
+      "question_text": "A patient is in Ventricular Tachycardia with a palpable pulse but is hypotensive and confused. What is the priority intervention?",
+      "options": [
+        { "id": "a", "text": "Administer a bolus of IV Lidocaine." },
+        { "id": "b", "text": "Prepare for immediate synchronized cardioversion." },
+        { "id": "c", "text": "Initiate high-quality CPR." },
+        { "id": "d", "text": "Administer 1mg Epinephrine IV." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "For unstable Ventricular Tachycardia with a pulse (indicated by hypotension and confusion), immediate synchronized cardioversion is the priority to convert the rhythm and stabilize the patient. Lidocaine may be used for stable VT but not in unstable patients. CPR is for pulseless patients.",
+      "related_rhythm_id": "vtach"
+    },
+    {
+      "id": "app_q13",
+      "questionType": "application",
+      "question_text": "The R-on-T phenomenon is particularly dangerous because it can lead to:",
+      "options": [
+        { "id": "a", "text": "Sinus Bradycardia." },
+        { "id": "b", "text": "Atrial Flutter." },
+        { "id": "c", "text": "Ventricular Fibrillation." },
+        { "id": "d", "text": "First Degree AV Block." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "The R-on-T phenomenon, where a PVC falls on the vulnerable T wave of the preceding beat, can lead to the initiation of more lethal ventricular arrhythmias, most notably Ventricular Fibrillation.",
+      "related_rhythm_id": "pvc"
+    },
+    {
+      "id": "app_q14",
+      "questionType": "application",
+      "question_text": "What is the primary action of Adenosine when administered for Supraventricular Tachycardia (SVT)?",
+      "options": [
+        { "id": "a", "text": "It directly converts the rhythm to normal sinus rhythm." },
+        { "id": "b", "text": "It slows conduction through the AV node." },
+        { "id": "c", "text": "It increases myocardial contractility." },
+        { "id": "d", "text": "It dilates coronary arteries." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "Adenosine's primary action in SVT is to temporarily block conduction through the AV node, interrupting the re-entry circuit that often causes SVT. This can terminate the SVT and restore sinus rhythm.",
+      "related_rhythm_id": "svt"
+    },
+    {
+      "id": "app_q15",
+      "questionType": "application",
+      "question_text": "A patient's ECG shows a flatline. The patient is unresponsive and pulseless. After confirming lead placement, what is the IMMEDIATE priority intervention?",
+      "options": [
+        { "id": "a", "text": "Defibrillate immediately." },
+        { "id": "b", "text": "Initiate CPR and administer Epinephrine." },
+        { "id": "c", "text": "Administer 0.5mg Atropine IV." },
+        { "id": "d", "text": "Prepare for transcutaneous pacing." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "A flatline ECG in an unresponsive, pulseless patient indicates Asystole. This is a non-shockable rhythm. The priority interventions are immediate high-quality CPR and administration of Epinephrine.",
+      "related_rhythm_id": "asystole"
+    },
+    {
+      "id": "app_q16",
+      "questionType": "application",
+      "question_text": "A nurse is educating a patient newly diagnosed with Atrial Fibrillation. Which of the following points is MOST critical to emphasize for long-term management?",
+      "options": [
+        { "id": "a", "text": "The importance of daily exercise to strengthen the heart." },
+        { "id": "b", "text": "The risk of stroke and the need for consistent anticoagulation." },
+        { "id": "c", "text": "Monitoring fluid intake to prevent fluid overload." },
+        { "id": "d", "text": "Avoiding all dairy products to reduce cholesterol." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The most significant long-term complication of Atrial Fibrillation is the risk of ischemic stroke due to blood clots forming in the fibrillating atria. Consistent anticoagulation therapy is paramount for stroke prevention.",
+      "related_rhythm_id": "afib"
+    },
+    {
+      "id": "app_q17",
+      "questionType": "application",
+      "question_text": "In a patient experiencing symptomatic Sinus Bradycardia, why is Atropine administered?",
+      "options": [
+        { "id": "a", "text": "To decrease myocardial oxygen demand." },
+        { "id": "b", "text": "To block the effects of the parasympathetic nervous system." },
+        { "id": "c", "text": "To increase ventricular contractility." },
+        { "id": "d", "text": "To directly stimulate the SA node." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "Atropine is an anticholinergic medication that blocks the effect of acetylcholine on the heart (parasympathetic nervous system), leading to an increased heart rate. It does not directly stimulate the SA node but inhibits the slowing effect.",
+      "related_rhythm_id": "sb"
+    },
+    {
+      "id": "app_q18",
+      "questionType": "application",
+      "question_text": "A patient presents with a regular, narrow-complex tachycardia at 160 bpm with no visible P waves. The patient is hemodynamically stable. What intervention should the nurse anticipate as the initial treatment?",
+      "options": [
+        { "id": "a", "text": "Synchronized cardioversion." },
+        { "id": "b", "text": "Administer IV Amiodarone." },
+        { "id": "c", "text": "Vagal maneuvers." },
+        { "id": "d", "text": "Immediate defibrillation." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "A regular, narrow-complex tachycardia with no visible P waves is highly suggestive of SVT. For stable patients, vagal maneuvers are the first-line intervention. If unsuccessful, Adenosine would be next. Cardioversion is for unstable patients.",
+      "related_rhythm_id": "svt"
+    },
+    {
+      "id": "app_q19",
+      "questionType": "application",
+      "question_text": "Which of the following is NOT one of the 'H's or 'T's (reversible causes) that should be assessed for in a patient with PEA or Asystole?",
+      "options": [
+        { "id": "a", "text": "Hypoxia" },
+        { "id": "b", "text": "Hyperglycemia" },
+        { "id": "c", "text": "Hypovolemia" },
+        { "id": "d", "text": "Tension Pneumothorax" }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The H's and T's are crucial reversible causes of cardiac arrest. Hyperglycemia is not typically listed as one of the immediate H's or T's, whereas Hypoxia, Hypovolemia, and Tension Pneumothorax are. The other 'H's are Hydrogen Ion (acidosis), Hypo-/Hyperkalemia, Hypothermia. The other 'T's are Toxins, Tamponade, Thrombosis.",
+      "related_rhythm_id": "pea"
+    },
+    {
+      "id": "app_q20",
+      "questionType": "application",
+      "question_text": "A patient's monitor shows Ventricular Fibrillation. The patient is pulseless. What is the immediate priority intervention?",
+      "options": [
+        { "id": "a", "text": "Administer 1mg Epinephrine IV." },
+        { "id": "b", "text": "Initiate high-quality CPR." },
+        { "id": "c", "text": "Defibrillate immediately." },
+        { "id": "d", "text": "Prepare for transcutaneous pacing." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Ventricular Fibrillation is a shockable rhythm. The single most important intervention is immediate defibrillation to stop the chaotic electrical activity and allow the heart's natural pacemaker to resume. CPR should be initiated immediately if a defibrillator is not available, but defibrillation takes priority once available.",
+      "related_rhythm_id": "vfib"
+    },
+    {
+      "id": "app_q21",
+      "questionType": "application",
+      "question_text": "A patient with Atrial Flutter has a consistent 4:1 AV conduction. What would be the approximate ventricular rate?",
+      "options": [
+        { "id": "a", "text": "75 bpm" },
+        { "id": "b", "text": "100 bpm" },
+        { "id": "c", "text": "150 bpm" },
+        { "id": "d", "text": "300 bpm" }
+      ],
+      "correct_option_id": "a",
+      "rationale": "Atrial Flutter typically has an atrial rate of around 300 bpm. With a 4:1 AV conduction, only one out of every four atrial impulses is conducted to the ventricles. Therefore, the ventricular rate would be 300 bpm / 4 = 75 bpm.",
+      "related_rhythm_id": "aflutter"
+    },
+    {
+      "id": "app_q22",
+      "questionType": "application",
+      "question_text": "A nurse is assessing a patient's ECG and observes an early, wide, bizarre QRS complex not preceded by a P wave, followed by a compensatory pause. This describes:",
+      "options": [
+        { "id": "a", "text": "Premature Atrial Contraction (PAC)." },
+        { "id": "b", "text": "Premature Junctional Contraction (PJC)." },
+        { "id": "c", "text": "Premature Ventricular Contraction (PVC)." },
+        { "id": "d", "text": "Atrial Fibrillation." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "The description of an early, wide, bizarre QRS complex not preceded by a P wave and followed by a compensatory pause is the classic ECG manifestation of a Premature Ventricular Contraction (PVC).",
+      "related_rhythm_id": "pvc"
+    },
+    {
+      "id": "app_q23",
+      "questionType": "application",
+      "question_text": "Which of the following interventions is appropriate for a patient in Asystole?",
+      "options": [
+        { "id": "a", "text": "Immediate defibrillation." },
+        { "id": "b", "text": "Transcutaneous pacing." },
+        { "id": "c", "text": "High-quality CPR and Epinephrine." },
+        { "id": "d", "text": "Synchronized cardioversion." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Asystole is a non-shockable rhythm, meaning defibrillation or cardioversion is ineffective. Transcutaneous pacing is generally not recommended for asystole due to poor outcomes. The primary treatment is high-quality CPR and administration of Epinephrine.",
+      "related_rhythm_id": "asystole"
+    },
+    {
+      "id": "app_q24",
+      "questionType": "application",
+      "question_text": "A patient with a normal sinus rhythm suddenly develops a heart rate of 115 bpm. What is the MOST important nursing action?",
+      "options": [
+        { "id": "a", "text": "Administer an ordered beta-blocker." },
+        { "id": "b", "text": "Prepare for synchronized cardioversion." },
+        { "id": "c", "text": "Assess for the underlying cause of the tachycardia." },
+        { "id": "d", "text": "Initiate vagal maneuvers." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "A heart rate of 115 bpm, if still a sinus rhythm, indicates Sinus Tachycardia. This is almost always a compensatory response. The priority is to identify and treat the underlying cause (e.g., pain, fever, anxiety, hypovolemia), rather than just treating the rate itself.",
+      "related_rhythm_id": "st"
+    },
+    {
+      "id": "app_q25",
+      "questionType": "application",
+      "question_text": "Which condition is a common cause of Sinus Bradycardia that might be considered a normal physiological finding?",
+      "options": [
+        { "id": "a", "text": "Fever" },
+        { "id": "b", "text": "Hypovolemia" },
+        { "id": "c", "text": "Well-conditioned athlete" },
+        { "id": "d", "text": "Acute Myocardial Infarction" }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Well-conditioned athletes often have a lower resting heart rate due to increased vagal tone and cardiac efficiency, making Sinus Bradycardia a normal physiological finding for them. The other options are pathological causes or causes of tachycardia.",
+      "related_rhythm_id": "sb"
+    },
+    {
+      "id": "app_q26",
+      "questionType": "application",
+      "question_text": "A patient in Atrial Fibrillation is on Warfarin. What is a critical nursing assessment to monitor related to this medication?",
+      "options": [
+        { "id": "a", "text": "Blood pressure for hypotension." },
+        { "id": "b", "text": "Blood glucose levels." },
+        { "id": "c", "text": "Signs of bleeding (e.g., petechiae, melena)." },
+        { "id": "d", "text": "Respiratory rate for bradypnea." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Warfarin is an anticoagulant used to prevent clot formation in Afib. The most critical assessment for a patient on Warfarin is to monitor for signs of bleeding, as it increases the risk of hemorrhage.",
+      "related_rhythm_id": "afib"
+    },
+    {
+      "id": "app_q27",
+      "questionType": "application",
+      "question_text": "What is the key difference between PEA and Asystole on an ECG monitor?",
+      "options": [
+        { "id": "a", "text": "PEA shows chaotic, disorganized activity; Asystole shows a flatline." },
+        { "id": "b", "text": "PEA shows organized electrical activity; Asystole shows no electrical activity." },
+        { "id": "c", "text": "PEA is a shockable rhythm; Asystole is not." },
+        { "id": "d", "text": "PEA has a pulse; Asystole does not." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "In PEA, there is organized electrical activity on the ECG monitor, but no mechanical pulse. In Asystole, there is a complete absence of electrical activity (a flatline). Neither PEA nor Asystole have a pulse, and neither are shockable rhythms.",
+      "related_rhythm_id": "pea"
+    },
+    {
+      "id": "app_q28",
+      "questionType": "application",
+      "question_text": "A patient in Supraventricular Tachycardia (SVT) and is hemodynamically stable. The nurse administers Adenosine as ordered. What transient ECG change should the nurse anticipate immediately after administration?",
+      "options": [
+        { "id": "a", "text": "Ventricular Fibrillation." },
+        { "id": "b", "text": "Brief period of asystole." },
+        { "id": "c", "text": "Sinus Tachycardia." },
+        { "id": "d", "text": "Atrial Flutter." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "Adenosine's primary action in SVT is to temporarily block conduction through the AV node, which often results in a brief period of asystole (a flatline) on the ECG before sinus rhythm (or the underlying rhythm) resumes. This is an expected side effect.",
+      "related_rhythm_id": "svt"
+    },
+    {
+      "id": "app_q29",
+      "questionType": "application",
+      "question_text": "Which ECG finding would most strongly suggest Hyperkalemia?",
+      "options": [
+        { "id": "a", "text": "Flattened T waves." },
+        { "id": "b", "text": "Peaked T waves." },
+        { "id": "c", "text": "ST elevation." },
+        { "id": "d", "text": "Prolonged PR interval." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "Peaked, narrow T waves are a classic ECG manifestation of hyperkalemia (high potassium levels). Flattened T waves are more associated with hypokalemia. ST elevation indicates MI. Prolonged PR interval indicates AV block.",
+      "related_rhythm_id": null
+    },
+    {
+      "id": "app_q30",
+      "questionType": "application",
+      "question_text": "The nurse notes a prolonged QT interval on a patient's ECG. This increases the patient's risk for what life-threatening arrhythmia?",
+      "options": [
+        { "id": "a", "text": "Atrial Fibrillation." },
+        { "id": "b", "text": "Sinus Bradycardia." },
+        { "id": "c", "text": "Ventricular Fibrillation, specifically Torsades de Pointes." },
+        { "id": "d", "text": "Supraventricular Tachycardia (SVT)." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "A prolonged QT interval indicates a delay in ventricular repolarization, making the ventricles vulnerable to premature beats that can trigger polymorphic Ventricular Tachycardia, specifically Torsades de Pointes, which can degenerate into V-Fib.",
+      "related_rhythm_id": null
+    },
+    {
+      "id": "app_q31",
+      "questionType": "application",
+      "question_text": "A patient is in cardiac arrest. The monitor shows Ventricular Fibrillation. After the first defibrillation attempt, what is the IMMEDIATE next step?",
+      "options": [
+        { "id": "a", "text": "Check for a pulse." },
+        { "id": "b", "text": "Administer 1mg Epinephrine IV." },
+        { "id": "c", "text": "Resume high-quality CPR." },
+        { "id": "d", "text": "Analyze rhythm again." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "After any defibrillation attempt for VF/pulseless VT, the immediate next step according to ACLS guidelines is to resume high-quality CPR for 2 minutes, minimizing interruptions. Pulse checks and rhythm analysis are done after the 2 minutes of CPR.",
+      "related_rhythm_id": "vfib"
+    },
+    {
+      "id": "app_q32",
+      "questionType": "application",
+      "question_text": "Which patient finding is most concerning when a patient has frequent PVCs?",
+      "options": [
+        { "id": "a", "text": "The patient reports an occasional 'skipped beat'." },
+        { "id": "b", "text": "The PVCs are unifocal (all look the same)." },
+        { "id": "c", "text": "The PVCs occur in bigeminy (every other beat)." },
+        { "id": "d", "text": "The PVCs fall on the T wave of the preceding beat (R-on-T)." }
+      ],
+      "correct_option_id": "d",
+      "rationale": "While frequent PVCs, bigeminy, and multifocal PVCs can be concerning, the R-on-T phenomenon is the most critical as it can trigger life-threatening ventricular arrhythmias like V-Fib. The T wave is a vulnerable period of repolarization.",
+      "related_rhythm_id": "pvc"
+    },
+    {
+      "id": "app_q33",
+      "questionType": "application",
+      "question_text": "The nurse notes a patient's ECG shows a regular rhythm at 130 bpm, with normal P waves and QRS complexes. The patient is anxious and febrile. What is the MOST appropriate nursing action?",
+      "options": [
+        { "id": "a", "text": "Administer ordered Digoxin to slow the heart rate." },
+        { "id": "b", "text": "Prepare for immediate synchronized cardioversion." },
+        { "id": "c", "text": "Administer an antipyretic and provide reassurance." },
+        { "id": "d", "text": "Place the patient in Trendelenburg position." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "This describes Sinus Tachycardia, which is often a compensatory response. Since the patient is anxious and febrile, treating these underlying causes (antipyretics for fever, reassurance for anxiety) is the most appropriate action, rather than directly suppressing the heart rate without addressing the cause.",
+      "related_rhythm_id": "st"
+    },
+    {
+      "id": "app_q34",
+      "questionType": "application",
+      "question_text": "Which of the following ECG findings is consistent with Atrial Flutter?",
+      "options": [
+        { "id": "a", "text": "Irregularly irregular rhythm with no discernible P waves." },
+        { "id": "b", "text": "Sawtooth 'F' waves and a regular or irregular ventricular rhythm." },
+        { "id": "c", "text": "Wide and bizarre QRS complexes at a rate of 180 bpm." },
+        { "id": "d", "text": "A ventricular rate of 30 bpm with P waves marching through QRS." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "Atrial Flutter is characterized by a rapid, regular atrial rhythm with distinctive sawtooth-shaped 'F' waves. The ventricular rhythm can be regular (if fixed AV block) or irregular (if variable AV block).",
+      "related_rhythm_id": "aflutter"
+    },
+    {
+      "id": "app_q35",
+      "questionType": "application",
+      "question_text": "A patient in cardiac arrest has a monitor showing PEA. The nurse should immediately:",
+      "options": [
+        { "id": "a", "text": "Defibrillate." },
+        { "id": "b", "text": "Administer Atropine." },
+        { "id": "c", "text": "Begin CPR and administer Epinephrine." },
+        { "id": "d", "text": "Perform synchronized cardioversion." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Pulseless Electrical Activity (PEA) is a non-shockable rhythm. The treatment involves immediate high-quality CPR and administration of Epinephrine, while simultaneously searching for and treating the underlying H's and T's.",
+      "related_rhythm_id": "pea"
+    },
+    {
+      "id": "app_q36",
+      "questionType": "application",
+      "question_text": "What is the primary concern for a patient in Atrial Fibrillation related to the pathophysiology of the rhythm?",
+      "options": [
+        { "id": "a", "text": "Extremely low heart rate." },
+        { "id": "b", "text": "High risk of blood clot formation and stroke." },
+        { "id": "c", "text": "Severe electrolyte imbalances." },
+        { "id": "d", "text": "Immediate progression to Ventricular Fibrillation." }
+      ],
+      "correct_option_id": "b",
+      "rationale": "The chaotic atrial activity in Atrial Fibrillation leads to inefficient emptying of the atria, causing blood stasis and a high risk of thrombus formation, particularly in the left atrial appendage. These clots can then embolize and cause a stroke.",
+      "related_rhythm_id": "afib"
+    },
+    {
+      "id": "app_q37",
+      "questionType": "application",
+      "question_text": "A patient is hypotensive and unresponsive. The ECG shows a regular wide-complex rhythm at 170 bpm. What is the immediate priority intervention?",
+      "options": [
+        { "id": "a", "text": "Administer Amiodarone 150mg IV." },
+        { "id": "b", "text": "Initiate high-quality CPR." },
+        { "id": "c", "text": "Defibrillate immediately." },
+        { "id": "d", "text": "Prepare for synchronized cardioversion." }
+      ],
+      "correct_option_id": "c",
+      "rationale": "A wide-complex tachycardia (likely VT) in an unresponsive, hypotensive patient indicates instability, likely progressing to pulselessness. If a pulse cannot be confirmed quickly (within 10 seconds), this should be treated as pulseless VT/VF, and immediate defibrillation is the priority. If a pulse is present but unstable, synchronized cardioversion would be indicated.",
+      "related_rhythm_id": "vtach"
+    },
+    {
+      "id": "app_q38",
+      "questionType": "application",
+      "question_text": "Which medication is typically administered FIRST for a stable patient in SVT who is unresponsive to vagal maneuvers?",
+      "options": [
+        { "id": "a", "text": "Diltiazem" },
+        { "id": "b", "text": "Metoprolol" },
+        { "id": "c", "text": "Adenosine" },
+        { "id": "d", "text": "Amiodarone" }
+      ],
+      "correct_option_id": "c",
+      "rationale": "Adenosine's primary action in SVT is to temporarily block conduction through the AV node, which often results in a brief period of asystole (a flatline) on the ECG before sinus rhythm (or the underlying rhythm) resumes. This is an expected side effect.",
+      "related_rhythm_id": "svt"
+    },
+    {
+      "id": "app_q39",
+      "questionType": "application",
+      "question_text": "A patient's ECG shows P waves occurring regularly at 80 bpm, but QRS complexes occur regularly at 35 bpm, with no apparent relationship between P waves and QRS. This describes:",
+      "options": [
+        { "id": "a", "text": "Sinus Bradycardia" },
+        { "id": "b", "text": "Second Degree AV Block Type II" },
+        { "id": "c", "text": "3rd Degree AV Block." },
+        { "id": "d", "text": "Atrial Flutter." }
+      ],
+      "correct_option_id": "d",
+      "rationale": "The independent atrial and ventricular rhythms, with P waves marching through QRS complexes, is the classic presentation of 3rd Degree AV Block (complete heart block), where the atria and ventricles are entirely dissociated.",
+      "related_rhythm_id": "avblock3"
+    },
+    {
+      "id": "app_q40",
+      "questionType": "application",
+      "question_text": "Which of the following is a normal PR interval duration?",
+      "options": [
+        { "id": "a", "text": "Less than 0.06 seconds" },
+        { "id": "b", "text": "0.12 - 0.20 seconds" },
+        { "id": "c", "text": "Greater than 0.20 seconds" },
+        { "id": "d", "text": "0.06 - 0.12 seconds" }
+      ],
+      "correct_option_id": "b",
+      "rationale": "A normal PR interval, representing the time it takes for the impulse to travel from the SA node through the atria and AV node, is typically between 0.12 and 0.20 seconds. A prolonged PR interval indicates a first-degree AV block.",
+      "related_rhythm_id": null
+    }
+  ],
+  "practice_rhythms": [
+    {
+      "id": "practice_rhythm_A",
+      "name": "Practice Rhythm A",
+      "image": "/images/rhythms/3rd degree heart block rate 30 PRI unable QRS 0.16.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [
+            { "id": "opt1", "text": "30 bpm" },
+            { "id": "opt2", "text": "60-100 bpm" },
+            { "id": "opt3", "text": "120-150 bpm" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The ventricular rate is consistently slow, typically 20-40 bpm for a junctional or ventricular escape rhythm, and in this example, it's specifically stated as 30 bpm."
+        },
+        "rhythm": {
+          "options": [
+            { "id": "opt1", "text": "Regular (P-P and R-R regular, but dissociated)" },
+            { "id": "opt2", "text": "Irregularly Irregular" },
+            { "id": "opt3", "text": "Regularly Irregular" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "In Third-Degree AV Block, both the atrial (P-P) and ventricular (R-R) rhythms are regular, but they are completely independent of each other (dissociated)."
+        },
+        "p_wave": {
+          "options": [
+            { "id": "opt1", "text": "Present, but dissociated from QRS" },
+            { "id": "opt2", "text": "Absent" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "P waves originate from the atria and are present, but they bear no consistent relationship to the QRS complexes because the electrical impulse is completely blocked at the AV node."
+        },
+        "pr_interval": {
+          "options": [
+            { "id": "opt1", "text": "Unable to determine (dissociated)" },
+            { "id": "opt2", "text": "Normal (0.12-0.20s)" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "Since the P waves and QRS complexes are dissociated, there is no consistent PR interval to measure."
+        },
+        "qrs_duration": {
+          "options": [
+            { "id": "opt1", "text": "0.16 seconds (wide)" },
+            { "id": "opt2", "text": "0.06-0.12 seconds (narrow)" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The QRS complex is wide because the ventricular impulse originates from a site below the AV node, leading to abnormal, slower ventricular depolarization."
+        },
+        "qt_interval": {
+          "options": [
+            { "id": "opt1", "text": "Prolonged (due to slow rate, typically >0.44s)" },
+            { "id": "opt2", "text": "Normal" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "A slower heart rate naturally prolongs the QT interval. It's important to assess for absolute prolongation and risk of Torsades de Pointes."
+        },
+        "overall_interpretation": {
+          "options": [
+            { "id": "opt1", "text": "3rd Degree AV Block (Complete Heart Block)" },
+            { "id": "opt2", "text": "Sinus Bradycardia" },
+            { "id": "opt3", "text": "Atrial Fibrillation" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The key features of regular but dissociated P-P and R-R intervals, with a slow ventricular rate and wide QRS, are diagnostic of 3rd Degree AV Block."
+        },
+        "nursing_action": {
+          "options": [
+            { "id": "opt1", "text": "Assess for symptoms of decreased cardiac output (dizziness, hypotension, altered mental status). Prepare for transcutaneous pacing. Notify provider immediately." },
+            { "id": "opt2", "text": "Continue to monitor. Document findings. No immediate intervention required." }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "Due to the risk of asystole and hemodynamic instability, immediate interventions like pacing are crucial for symptomatic 3rd Degree AV block."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_B",
+      "name": "Practice Rhythm B",
+      "image": "/images/rhythms/a-flutter rate 70 pri unable qrs 0.06.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [
+            { "id": "opt1", "text": "70 bpm" },
+            { "id": "opt2", "text": "150 bpm" },
+            { "id": "opt3", "text": "300 bpm (atrial rate)" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The ventricular rate is 70 bpm, indicating a controlled ventricular response, likely with a 4:1 AV block if the atrial rate is around 280-300 bpm."
+        },
+        "rhythm": {
+          "options": [
+            { "id": "opt1", "text": "Regular or irregular (depending on block)" },
+            { "id": "opt2", "text": "Irregularly Irregular" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The atrial rhythm is typically regular (sawtooth waves), but the ventricular rhythm can be regular (with a fixed AV block ratio) or irregular (with a variable AV block ratio)."
+        },
+        "p_wave": {
+          "options": [
+            { "id": "opt1", "text": "Absent, replaced by sawtooth flutter waves" },
+            { "id": "opt2", "text": "Present, upright, one for each QRS" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "True P waves are absent; instead, characteristic sawtooth-shaped flutter waves (F waves) are seen, especially in leads II, III, and aVF."
+        },
+        "pr_interval": {
+          "options": [
+            { "id": "opt1", "text": "Unable to determine" },
+            { "id": "opt2", "text": "Normal (0.12-0.20s)" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "Since there are no true P waves and the conduction is irregular or blocked through the AV node, a consistent PR interval cannot be measured."
+        },
+        "qrs_duration": {
+          "options": [
+            { "id": "opt1", "text": "0.06 seconds (narrow)" },
+            { "id": "opt2", "text": "0.12 seconds (wide)" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The impulse originates in the atria and conducts normally through the ventricles, resulting in a narrow QRS complex."
+        },
+        "qt_interval": {
+          "options": [
+            { "id": "opt1", "text": "Normal or difficult to assess" },
+            { "id": "opt2", "text": "Prolonged" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval may be normal, but its accurate assessment can be difficult due to the presence of flutter waves masking the end of the T wave or the rapid ventricular rate."
+        },
+        "overall_interpretation": {
+          "options": [
+            { "id": "opt1", "text": "Atrial Flutter" },
+            { "id": "opt2", "text": "Atrial Fibrillation" },
+            { "id": "opt3", "text": "Supraventricular Tachycardia" }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "The presence of characteristic sawtooth flutter waves with a discernible ventricular rate is diagnostic of Atrial Flutter."
+        },
+        "nursing_action": {
+          "options": [
+            { "id": "opt1", "text": "Assess for symptoms. Prepare for rate control medications (beta-blockers, calcium channel blockers) or cardioversion if unstable. Consider anticoagulation." },
+            { "id": "opt2", "text": "Initiate CPR immediately. Defibrillate as soon as possible." }
+          ],
+          "correct_id": "opt1",
+          "correct_rationale": "Management focuses on controlling the ventricular rate, restoring sinus rhythm if necessary, and preventing thromboembolic events with anticoagulation due to atrial stasis."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_C",
+      "name": "Practice Rhythm C",
+      "image": "/images/rhythms/asystole rate none pri none qrs none.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "<60 bpm" }, { "id": "opt3", "text": ">100 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Asystole is characterized by a complete absence of electrical activity, meaning no heart rate."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Asystole (flatline)" }, { "id": "opt2", "text": "Chaotic / Irregular / Wavy line" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The ECG shows a flatline, indicating no organized electrical activity and thus Asystole."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Present" }],
+          "correct_id": "opt1",
+          "correct_rationale": "With no electrical activity, no P waves are present."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Unable to determine" }],
+          "correct_id": "opt1",
+          "correct_rationale": "There are no P waves or QRS complexes to measure a PR interval."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "<0.12s (narrow)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "There is no ventricular electrical activity, so no QRS complexes are present."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Normal" }],
+          "correct_id": "opt1",
+          "correct_rationale": "With no QRS or T waves, the QT interval cannot be measured."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Asystole" }, { "id": "opt2", "text": "Ventricular Fibrillation" }, { "id": "opt3", "text": "Pulseless Electrical Activity" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The absence of all electrical activity on the ECG defines Asystole."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Initiate CPR immediately. Administer Epinephrine. Do NOT defibrillate. Search for and treat reversible causes (H's and T's)." }, { "id": "opt2", "text": "Prepare for transcutaneous pacing." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Asystole is a non-shockable rhythm. High-quality CPR and Epinephrine are the mainstays of treatment, while aggressively searching for underlying reversible causes."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_D",
+      "name": "Practice Rhythm D",
+      "image": "/images/rhythms/atrial fibrillation rate 70 PRI unable QRS 0.08.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "70 bpm" }, { "id": "opt2", "text": "40 bpm" }, { "id": "opt3", "text": "120 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The ventricular rate is 70 bpm, indicating the ventricular response is controlled, not rapid or bradycardic."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Irregularly irregular" }, { "id": "opt2", "text": "Regular" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The hallmark of Atrial Fibrillation is an irregularly irregular ventricular rhythm, due to chaotic atrial impulses."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "Absent, replaced by chaotic fibrillatory waves" }, { "id": "opt2", "text": "Present, upright" }],
+          "correct_id": "opt1",
+          "correct_rationale": "True P waves are absent, replaced by chaotic, small, irregular fibrillatory waves (f waves)."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "Unable to determine" }, { "id": "opt2", "text": "Normal (0.12-0.20s)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "With no discernible P waves and irregular conduction through the AV node, the PR interval cannot be measured."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "0.08 seconds (narrow)" }, { "id": "opt2", "text": "0.16 seconds (wide)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The impulse originates in the atria and conducts normally through the ventricles, resulting in a narrow QRS complex."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "Normal or difficult to assess" }, { "id": "opt2", "text": "Prolonged" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval may appear normal, but its measurement can be challenging due to the irregular rhythm and potential for overlying f-waves."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Atrial Fibrillation with controlled ventricular response" }, { "id": "opt2", "text": "Atrial Flutter" }, { "id": "opt3", "text": "Normal Sinus Rhythm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The combination of irregularly irregular rhythm, absent P waves replaced by fibrillatory waves, and a ventricular rate of 70 bpm indicates Atrial Fibrillation with a controlled ventricular response."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Assess for symptoms. Administer rate control medications as ordered. Ensure anticoagulation is in place to prevent stroke." }, { "id": "opt2", "text": "Prepare for transcutaneous pacing." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Key management strategies for Afib include rate control to improve symptoms, and anticoagulation to prevent stroke due to the risk of clot formation in the atria."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_E",
+      "name": "Practice Rhythm E",
+      "image": "/images/rhythms/sinus bradycardia rate 40 PRI 0.2 QRS 0.08.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "40 bpm" }, { "id": "opt2", "text": "70 bpm" }, { "id": "opt3", "text": "110 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The rate is below the normal range of 60-100 bpm, consistent with bradycardia."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Regular" }, { "id": "opt2", "text": "Irregular" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The R-R intervals are consistent, indicating a regular rhythm."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "Present, upright, one for each QRS" }, { "id": "opt2", "text": "Absent" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Each QRS complex is preceded by a normal, upright P wave, indicating sinus origin."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "0.2 seconds (normal upper limit)" }, { "id": "opt2", "text": "0.10 seconds (short)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The PR interval is at the upper limit of normal, indicating slightly slower but still acceptable AV conduction."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "0.08 seconds (normal)" }, { "id": "opt2", "text": "0.16 seconds (wide)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QRS duration is within normal limits, indicating normal ventricular depolarization."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "Normal for rate" }, { "id": "opt2", "text": "Shortened" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval is within expected limits when corrected for the slow heart rate."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Sinus Bradycardia" }, { "id": "opt2", "text": "3rd Degree AV Block" }, { "id": "opt3", "text": "Normal Sinus Rhythm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "A regular rhythm with P waves before every QRS and a heart rate below 60 bpm defines Sinus Bradycardia."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Assess patient for symptoms (dizziness, hypotension). If symptomatic, prepare to administer Atropine. Identify and treat underlying cause." }, { "id": "opt2", "text": "Initiate CPR immediately. Defibrillate." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Management of sinus bradycardia is focused on addressing symptoms; if symptomatic, medications like Atropine are used, or pacing if necessary, while identifying the cause."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_F",
+      "name": "Practice Rhythm F",
+      "image": "/images/rhythms/sinus tachyacrdia. rhythym 100-110 PRI 0.16, QRS 0.08.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "100-110 bpm" }, { "id": "opt2", "text": "70 bpm" }, { "id": "opt3", "text": "40 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The rate is above the normal range, indicating tachycardia, specifically 100-110 bpm."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Regular" }, { "id": "opt2", "text": "Irregularly irregular" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The R-R intervals are consistent, indicating a regular rhythm."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "Present, upright, one for each QRS" }, { "id": "opt2", "text": "Absent" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Each QRS complex is preceded by a normal, upright P wave, indicating sinus origin."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "0.16 seconds (normal)" }, { "id": "opt2", "text": "Prolonged (>0.20s)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The PR interval is within normal limits, indicating normal AV conduction."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "0.08 seconds (normal)" }, { "id": "opt2", "text": "0.14 seconds (wide)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QRS duration is within normal limits, indicating normal ventricular depolarization."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "Normal for rate" }, { "id": "opt2", "text": "Prolonged" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval shortens with increasing heart rate, and is within expected limits for this tachycardia."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Sinus Tachycardia" }, { "id": "opt2", "text": "Supraventricular Tachycardia" }, { "id": "opt3", "text": "Normal Sinus Rhythm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "A regular rhythm with P waves before every QRS and a heart rate above 100 bpm defines Sinus Tachycardia."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Assess for underlying cause (pain, fever, anxiety, hypovolemia, hypoxia). Treat the cause, not just the rate. Administer fluids if hypovolemic, pain medication if in pain, oxygen if hypoxic." }, { "id": "opt2", "text": "Administer Atropine." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Sinus tachycardia is almost always a compensatory rhythm, so the priority is to identify and treat the underlying cause."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_G",
+      "name": "Practice Rhythm G",
+      "image": "/images/rhythms/SR with peaked t waves rate 70 PRI 0.2 QRS 0.08.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "70 bpm" }, { "id": "opt2", "text": "40 bpm" }, { "id": "opt3", "text": "120 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The heart rate is within the normal range of 60-100 bpm."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Regular" }, { "id": "opt2", "text": "Irregular" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The R-R intervals are consistent, indicating a regular rhythm."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "Present, upright, one for each QRS" }, { "id": "opt2", "text": "Absent" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Each QRS complex is preceded by a normal, upright P wave, indicating sinus origin."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "0.2 seconds (normal upper limit)" }, { "id": "opt2", "text": "Prolonged (>0.20s)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The PR interval is at the upper limit of normal, indicating slightly slower but acceptable AV conduction."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "0.08 seconds (normal)" }, { "id": "opt2", "text": "0.14 seconds (wide)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QRS duration is within normal limits, indicating normal ventricular depolarization."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "Normal or difficult to assess" }, { "id": "opt2", "text": "Prolonged" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval should be assessed and corrected for rate, but the primary finding is the T wave morphology."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Sinus Rhythm with Peaked T Waves (Hyperkalemia suspected)" }, { "id": "opt2", "text": "Normal Sinus Rhythm" }, { "id": "opt3", "text": "Myocardial Ischemia" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The presence of tall, narrow, peaked T waves in a sinus rhythm is a classic ECG sign of hyperkalemia."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Assess for hyperkalemia. Check electrolyte levels immediately. Notify provider for potential treatment of hyperkalemia. Monitor ECG for further changes." }, { "id": "opt2", "text": "Continue to monitor." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Hyperkalemia can rapidly lead to fatal arrhythmias, so immediate assessment of potassium levels and appropriate medical intervention are critical."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_H",
+      "name": "Practice Rhythm H",
+      "image": "/images/rhythms/svt rate 190 PRI unable qrs 0.08.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "190 bpm" }, { "id": "opt2", "text": "100 bpm" }, { "id": "opt3", "text": "70 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The heart rate is significantly elevated, typically between 150-250 bpm for SVT."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Regular" }, { "id": "opt2", "text": "Irregularly Irregular" }],
+          "correct_id": "opt1",
+          "correct_rationale": "SVT is typically a very regular rhythm."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "Absent/Hidden (often buried in T wave or QRS)" }, { "id": "opt2", "text": "Present, upright" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Due to the rapid atrial rate, P waves are often obscured by the preceding T wave or merged into the QRS complex."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "Unable to determine" }, { "id": "opt2", "text": "Normal (0.12-0.20s)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Since P waves are often not clearly discernible or are hidden, the PR interval cannot be accurately measured."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "0.08 seconds (narrow)" }, { "id": "opt2", "text": "0.16 seconds (wide)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The impulse originates above the ventricles and conducts normally through the ventricular conduction system, resulting in a narrow QRS complex."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "Shortened (due to rapid rate)" }, { "id": "opt2", "text": "Normal" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The QT interval naturally shortens with an increase in heart rate. It can be difficult to assess accurately due to the rapid rate."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Supraventricular Tachycardia (SVT)" }, { "id": "opt2", "text": "Sinus Tachycardia" }, { "id": "opt3", "text": "Atrial Flutter" }],
+          "correct_id": "opt1",
+          "correct_rationale": "A regular, narrow-complex tachycardia with hidden or indiscernible P waves and a rate between 150-250 bpm is characteristic of SVT."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Assess for hemodynamic stability. If stable, attempt vagal maneuvers. Prepare to administer Adenosine. If unstable, prepare for synchronized cardioversion." }, { "id": "opt2", "text": "Assess for underlying cause and treat the cause." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Initial management for stable SVT involves vagal maneuvers, followed by Adenosine. For unstable SVT, synchronized cardioversion is the priority."
+        }
+      }
+    },
+    {
+      "id": "practice_rhythm_I",
+      "name": "Practice Rhythm I",
+      "image": "/images/rhythms/ventricular fibrillation rate non PRI none QRS none.png",
+      "interpretation_steps_answers": {
+        "rate": {
+          "options": [{ "id": "opt1", "text": "None (chaotic)" }, { "id": "opt2", "text": "0 bpm" }, { "id": "opt3", "text": "<40 bpm" }],
+          "correct_id": "opt1",
+          "correct_rationale": "Ventricular Fibrillation is characterized by a chaotic, unmeasurable ventricular rate with no organized activity."
+        },
+        "rhythm": {
+          "options": [{ "id": "opt1", "text": "Chaotic / Irregular / Wavy line" }, { "id": "opt2", "text": "Asystole (flatline)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The rhythm is completely disorganized and chaotic, often described as a wavy or quivering line, with no discernible pattern."
+        },
+        "p_wave": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Present" }],
+          "correct_id": "opt1",
+          "correct_rationale": "With completely disorganized ventricular activity, no organized atrial depolarization (P waves) is present."
+        },
+        "pr_interval": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Unable to determine" }],
+          "correct_id": "opt1",
+          "correct_rationale": "There are no P waves or QRS complexes to measure a PR interval."
+        },
+        "qrs_duration": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Wide (>0.12s)" }],
+          "correct_id": "opt1",
+          "correct_rationale": "There is no organized ventricular electrical activity, so no discernible QRS complexes are present."
+        },
+        "qt_interval": {
+          "options": [{ "id": "opt1", "text": "None" }, { "id": "opt2", "text": "Prolonged" }],
+          "correct_id": "opt1",
+          "correct_rationale": "With no QRS or T waves, the QT interval cannot be measured."
+        },
+        "overall_interpretation": {
+          "options": [{ "id": "opt1", "text": "Ventricular Fibrillation (V-Fib)" }, { "id": "opt2", "text": "Asystole" }, { "id": "opt3", "text": "Ventricular Tachycardia" }],
+          "correct_id": "opt1",
+          "correct_rationale": "The chaotic, disorganized electrical activity on the ECG with no discernible P waves, QRS complexes, or T waves is diagnostic of Ventricular Fibrillation."
+        },
+        "nursing_action": {
+          "options": [{ "id": "opt1", "text": "Initiate CPR immediately. Defibrillate as soon as possible. Administer Epinephrine. Search for and treat reversible causes (H's and T's)." }, { "id": "opt2", "text": "Prepare for transcutaneous pacing." }],
+          "correct_id": "opt1",
+          "correct_rationale": "Ventricular Fibrillation is a life-threatening, shockable rhythm. Immediate defibrillation and high-quality CPR are critical for survival."
+        }
+      }
+    }
+  ]
+}
